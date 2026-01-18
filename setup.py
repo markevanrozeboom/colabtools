@@ -22,7 +22,7 @@ DEPENDENCIES = (
     'google-auth==2.43.0',
     'ipykernel==6.17.1',
     'ipyparallel==8.8.0',
-    'ipython==7.34.0',
+    'ipython==8.10.0',
     'pandas==2.2.2',
     'jupyter-server==2.14.0',
     'portpicker==1.5.2',
